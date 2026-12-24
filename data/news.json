@@ -1,8 +1,8 @@
 {
-  "updated_ts": 1798101369,
+  "updated_ts": 1798101412,
   "updated_label": "2026-12-24 17:36 KST",
   "retention_days": 5,
-  "total": 155,
+  "total": 156,
   "articles": [
     {
       "id": "kr:코스피기관매수세에044%상승5200선마감",
@@ -14,6 +14,17 @@
       "pub_ts": 1798100044,
       "pub_date": "2026-12-24",
       "pub_kst": "2026-12-24 17:14"
+    },
+    {
+      "id": "kr:마감시황코스피기관매수에044%상승코스닥은045%하락",
+      "cat": "kr",
+      "cat_label": "국내증시",
+      "title": "[마감시황] 코스피, 기관 매수에 0.44% 상승...코스닥은 0.45% 하락",
+      "source": "한양경제",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pUjBXc2IwX0ZFakdzN1RSQmd0NXF4dC1vRlFBUGg0M21hNnVKcUhtNy1jTGxPekYtSUQ3MmE2YkhVQjdNYkFMY09FSlhCVS1McmZLMW9YdGVzTzhHVzFYRm12a2ZHWmFZYzMwZEIxX0ViQQ?oc=5",
+      "pub_ts": 1798099473,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 17:04"
     },
     {
       "id": "economy:월가전문가연준AI투자붐을경기과열로오판금리인상은이중긴축",
@@ -58,6 +69,17 @@
       "pub_ts": 1798099140,
       "pub_date": "2026-12-24",
       "pub_kst": "2026-12-24 16:59"
+    },
+    {
+      "id": "kr:“내년코스피8300갈까”한국투자증권26~27일증시전망특집방송",
+      "cat": "kr",
+      "cat_label": "국내증시",
+      "title": "“내년 코스피 8300 갈까”…한국투자증권, 26~27일 증시 전망 특집 방송",
+      "source": "디지털데일리",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HWHBQbjNxRmg5OElzWUoyaGRzTVJZeWtad0dlODU5d0FNalhjcnJmVGZnRGJjSzU4TmlidWo5OWxFTHUzdi0xWUlXaEFYeEo3OGJwVlZjQnUtMTYtLWJZc2IxWUU?oc=5",
+      "pub_ts": 1798098970,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 16:56"
     },
     {
       "id": "kr:코스피크리스마스연휴앞두고소폭상승마감코스닥은하락",
@@ -192,6 +214,17 @@
       "pub_kst": "2026-12-24 16:05"
     },
     {
+      "id": "economy:원달러환율35원내린13354원",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "원·달러 환율, 3.5원 내린 1335.4원",
+      "source": "Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeG81MURXazRRbXVNVTBwUVFJRzU4Sk5VaGYydjl3cFlkX2EwLTdvTVItVFhXYmJRc01VN2FiaE9POFRGdjI0clIxQ0Z2RHpqa2F0OUtOSTBJVUdvVHJaRFM1S21fRjNfd21QT04xV0F4NXFOUTVyM3pqNnlvRmsxb1FBTF94Z9IBmgFBVV95cUxPcm5zVXJHVGpsUlR3cDNZZXRnZE1TZXZUaWxaU01ERWpoOGVNQktUbW0zeWZkVkNpaWlsbmZ1Z2c1czd6UXUyVGxzM3IzU0JuTUhNVldaMDN6LWdHanFyLTJGQmtxQWJzTWJQZ2t4ek9HQ0pTUFRiNFAySE1CMXczZEV6eXdSYXFFQ3NCNGl1c0N6WlNBZVE2cGZ3?oc=5",
+      "pub_ts": 1798095840,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 16:04"
+    },
+    {
       "id": "economy:1330원대기록한달러/원환율",
       "cat": "economy",
       "cat_label": "경제·금리",
@@ -258,17 +291,6 @@
       "pub_kst": "2026-12-24 15:50"
     },
     {
-      "id": "economy:원달러환율35원내린13354원",
-      "cat": "economy",
-      "cat_label": "경제·금리",
-      "title": "원·달러 환율, 3.5원 내린 1335.4원",
-      "source": "조세일보",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKemJHRmtRRWUwWXlKX1J6R0FYanJ1UFMxeGFQVGJlT1JwUEVtOFRfUWxDczlUR2VVWG5RY1pjRnNuUF9rR3Jpc2FuMDdOYmhLazZGR1hDcTJRUGtUQXJqQ1FSY255ZGdta3BXaVBtNmhUV213?oc=5",
-      "pub_ts": 1798095027,
-      "pub_date": "2026-12-24",
-      "pub_kst": "2026-12-24 15:50"
-    },
-    {
       "id": "economy:외환원/달러환율35원내린13354원15:30기준가",
       "cat": "economy",
       "cat_label": "경제·금리",
@@ -289,17 +311,6 @@
       "pub_ts": 1798094565,
       "pub_date": "2026-12-24",
       "pub_kst": "2026-12-24 15:42"
-    },
-    {
-      "id": "economy:일본은행총재“AI발물가압력주목”추가금리인상시사",
-      "cat": "economy",
-      "cat_label": "경제·금리",
-      "title": "일본은행 총재 “AI발 물가 압력 주목”…추가 금리 인상 시사",
-      "source": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84NS1LMUEyY3djbGdDUlllRU8wN2U5RGVwUldKWnB5b1pHMi1JMllrVENiSFZ4MWd4MXJjTmpjMmxhTjFCb05wU1AyNHYzdUU5ZnlYUFp0RmtOeFhST3RfNzBlUzhTZzd6X0sweXJ2NTN0REl6T00wYdIBeEFVX3lxTE84NS1LMUEyY3djbGdDUlllRU8wN2U5RGVwUldKWnB5b1pHMi1JMllrVENiSFZ4MWd4MXJjTmpjMmxhTjFCb05wU1AyNHYzdUU5ZnlYUFp0RmtOeFhST3RfNzBlUzhTZzd6X0sweXJ2NTN0REl6T00wYQ?oc=5",
-      "pub_ts": 1798094518,
-      "pub_date": "2026-12-24",
-      "pub_kst": "2026-12-24 15:41"
     },
     {
       "id": "kr:미중휴전에올랐지만외국인은‘팔자’코스피044%↑마감시황",
