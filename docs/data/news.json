@@ -1,9 +1,207 @@
 {
-  "updated_ts": 1798072719,
-  "updated_label": "2026-12-24 09:38 KST",
+  "updated_ts": 1798073995,
+  "updated_label": "2026-12-24 09:59 KST",
   "retention_days": 180,
-  "total": 86,
+  "total": 107,
   "articles": [
+    {
+      "id": "economy:호남권생물자원관섬연안자원조사발굴전문가모집",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "호남권생물자원관, 섬·연안 자원 조사·발굴 전문가 모집",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261224046500054",
+      "pub_ts": 1798073644,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 09:54"
+    },
+    {
+      "id": "economy:동해시송정중앙로옥외광고물정비시범구역지정경관개선",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "동해시, 송정중앙로 옥외광고물 정비 시범구역 지정…경관 개선",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261224048400062",
+      "pub_ts": 1798073635,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 09:53"
+    },
+    {
+      "id": "economy:신한은행배우장나라와연말유기동물사랑나눔행사",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "신한은행, 배우 장나라와 연말 '유기동물 사랑 나눔' 행사",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261224048200002",
+      "pub_ts": 1798073511,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 09:51"
+    },
+    {
+      "id": "economy:우리은행더본코리아와지역상권침체대응상생협력업무협약",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "우리은행, 더본코리아와 지역상권 침체 대응 상생협력 업무협약",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261224044700002",
+      "pub_ts": 1798073493,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 09:51"
+    },
+    {
+      "id": "kr:산타랠리불씨살리나코스피미중휴전연장에1%안팎상승종합",
+      "cat": "kr",
+      "cat_label": "국내증시",
+      "title": "산타랠리 불씨 살리나…코스피, 미중휴전 연장에 1% 안팎 상승(종합)",
+      "source": "매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RMmlqQURBWVJSa01CVm9JTXgtSldXcWs4T0lHYm92RENQbE5ZTnE3SDV5YUFwLThubE0wUEtlZGF6Q2JVVE9Eb2x6Y2pIMllsS0E?oc=5",
+      "pub_ts": 1798073455,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 09:50"
+    },
+    {
+      "id": "economy:경남형장애인동행일자리23호점온울림터개소",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "경남형 장애인 동행일자리 2·3호점 '온울림'·'터' 개소",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261224044900052",
+      "pub_ts": 1798073439,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 09:50"
+    },
+    {
+      "id": "kr:美반도체주반등에코스피5300선목전삼전닉스동반상승",
+      "cat": "kr",
+      "cat_label": "국내증시",
+      "title": "美 반도체주 반등에 코스피, 5300선 목전…삼전닉스 동반 상승",
+      "source": "매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VZEhYWTE3Rno0M0JkY19zNGNmWnpkaUtUTVhtaHN0X2didUJtNTk2M0cxYWNDa1Bwd2ZlNWFBS3ZXSHRUeGZPblliUWZfc2hGRmc?oc=5",
+      "pub_ts": 1798073238,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 09:47"
+    },
+    {
+      "id": "economy:강원고성군분산에너지특구선정에너지자립기반마련",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "강원 고성군, 분산 에너지 특구 선정…에너지 자립 기반 마련",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261224045800062",
+      "pub_ts": 1798073150,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 09:45"
+    },
+    {
+      "id": "economy:삼척시실습중심직업교육시설건립지역인재양성",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "삼척시, 실습 중심 직업교육시설 건립…지역 인재 양성",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261224043400062",
+      "pub_ts": 1798072988,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 09:43"
+    },
+    {
+      "id": "kr:코스피미중무역휴전연장에1%대상승출발",
+      "cat": "kr",
+      "cat_label": "국내증시",
+      "title": "코스피, 미중 무역휴전 연장에 1%대 상승 출발",
+      "source": "뉴스토마토",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BeWMtUU41cnNTM2xQeW40eURjNkFSR3A0Z3JNam1GbHlyWmNKd0ZkVVJ5TTRRVDdIdkN2M256ckh1QjRDa0hWcEZ0dXlKbVV2UERHUE1kNldaUEhJc1FwQg?oc=5",
+      "pub_ts": 1798072937,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 09:42"
+    },
+    {
+      "id": "kr:코스피美기술주반등에5270선상승삼전닉스강세",
+      "cat": "kr",
+      "cat_label": "국내증시",
+      "title": "코스피, 美 기술주 반등에 5,270선 상승...삼전·닉스 강세",
+      "source": "M이코노미뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMdEdkc2k2QWlVTHZxNUJxQ0lQN2prb005VmM5Nmd3Yk82Z3BERl80ZG1rV3dzdG9oMTJua2RqRlYxaURWLU5LWnExeTc5cnVJcUozVDFDeThEUFlWUHRIMVMwb0lDT2M?oc=5",
+      "pub_ts": 1798072893,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 09:41"
+    },
+    {
+      "id": "us:S&P500선물미중무역휴전연장에상승세美국채금리↑",
+      "cat": "us",
+      "cat_label": "미국·글로벌",
+      "title": "S&P500 선물, 미·중 무역 휴전 연장에 상승세…美 국채금리↑",
+      "source": "연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzc1ppclBWdnN2UlZRbDdDRjIwR3l2b2ZFMzRBeUxOcTVSWm9PbTY4b2pVaUY3Y2luQkt0TnZXMGhKRExwWUdvekMzU1lzdGNnb0F1eGVfMHZYODhSalBfSmlFYlBuaGlvWDNLTzNvaHQ?oc=5",
+      "pub_ts": 1798072861,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 09:41"
+    },
+    {
+      "id": "us:나스닥ETF美에역수출한타임폴리오제일큰판에서붙어볼것",
+      "cat": "us",
+      "cat_label": "미국·글로벌",
+      "title": "'나스닥 ETF' 美에 역수출한 타임폴리오...\"제일 큰 판에서 붙어볼 것\"",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oaEhfRHRKTUtsSlRXZy1TdHJ5QTk4akxGdXdJVkhrbm8yRVhrblBnUGZSMEZMR2N3ZjVmbUl4SmVBM0ZwbUwyOTVUdHFlNE9vRDJleDFqOVhQQQ?oc=5",
+      "pub_ts": 1798072787,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 09:39"
+    },
+    {
+      "id": "us:뉴욕증시다우5만선회복미중무역휴전연장",
+      "cat": "us",
+      "cat_label": "미국·글로벌",
+      "title": "[뉴욕증시] 다우 5만선 회복…미·중 무역휴전 연장",
+      "source": "자본시장뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mMHQ2QVBKOGwyQ2lZVmFRTl9VZG9KcUw4cmpoWnBmWkxQX0puOW1SVmE2UG5XR3ByUHpFWXEzOVFueDRoMGl0b0xkdklRTkstbXhhTy10UUZLNlo4LWgzSjdGd2oyUFk2?oc=5",
+      "pub_ts": 1798072786,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 09:39"
+    },
+    {
+      "id": "us:뉴욕증시기술주반등에일제상승앤트로픽109%↑엔비디아44%↑",
+      "cat": "us",
+      "cat_label": "미국·글로벌",
+      "title": "뉴욕증시, 기술주 반등에 일제 상승…앤트로픽10.9%↑·엔비디아 4.4%↑",
+      "source": "티제이비",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TZlp4eXA4VDFyZVVtY2NiaUZWLWl4bkhhSnkxbU83SnExZWZ4OHZGRzc0Ty1QcS1OaXdialF4WkxMdEUyeERVMGlWblAxTDlzenBtQnJ6c0xlM08z?oc=5",
+      "pub_ts": 1798072758,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 09:39"
+    },
+    {
+      "id": "economy:강태영NH농협은행장1년연임역대2번째연임",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "강태영 NH농협은행장 1년 연임…역대 2번째 연임",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261224039151002",
+      "pub_ts": 1798072636,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 09:37"
+    },
+    {
+      "id": "economy:임대주택수리신청사진으로해결LH내집속속서비스출시",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "임대주택 수리 신청 사진으로 해결…LH, '내집속속' 서비스 출시",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261224042300003",
+      "pub_ts": 1798072571,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 09:36"
+    },
+    {
+      "id": "economy:특징주대규모계약등에방산주강세",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "[특징주] 대규모 계약 등에 방산주 강세",
+      "source": "연합뉴스",
+      "link": "https://www.yna.co.kr/view/AKR20261224041600008",
+      "pub_ts": 1798072501,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 09:35"
+    },
     {
       "id": "economy:속초시고유가피해지원금평가가등급특교세1억5천만원",
       "cat": "economy",
@@ -36,6 +234,17 @@
       "pub_ts": 1798072369,
       "pub_date": "2026-12-24",
       "pub_kst": "2026-12-24 09:32"
+    },
+    {
+      "id": "kr:코스피134%상승출발장초반5260선유지",
+      "cat": "kr",
+      "cat_label": "국내증시",
+      "title": "코스피, 1.34% 상승 출발…장 초반 5260선 유지",
+      "source": "인더스트리뉴스",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BZ2FLVDZZTTd0WXpUV3R2R2FvV3R1aVljMUxsd09jS21GZXh6RmVSQVAyQW02RVozbzZEcVhWdXJ0cG44VG85OW9aU1R2d1dGTjU2RC1FRGh1V0NFbVdzRjlSZk1fWGxMZ0VPakFQempMQQ?oc=5",
+      "pub_ts": 1798072302,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 09:31"
     },
     {
       "id": "economy:맥도날드행운버거출시캠페인모델에카리나",
@@ -610,6 +819,17 @@
       "pub_kst": "2026-12-24 08:00"
     },
     {
+      "id": "us:오늘의글로벌마켓뉴욕증시기술주중심강세3대지수상승세",
+      "cat": "us",
+      "cat_label": "미국·글로벌",
+      "title": "[오늘의 글로벌마켓] 뉴욕증시, 기술주 중심 강세...3대지수 상승세",
+      "source": "오피니언뉴스",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SWlFIRVBlM0RqcGgwLXVrYzFuXzlqWGpDcGNfRGxlSTBNSHhyaE1VR3hvYnRrczRXeWZTcGxMYmJtV3dXWnM5VUxwVFYtNENZWTBJdFR6LXNNbU1EV3diLXItR0FZNUZ4SXFYWnltbkJldw?oc=5",
+      "pub_ts": 1798066467,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 07:54"
+    },
+    {
       "id": "us:뉴욕증시기술주강세에3대지수상승마감",
       "cat": "us",
       "cat_label": "미국·글로벌",
@@ -641,6 +861,17 @@
       "pub_ts": 1798066110,
       "pub_date": "2026-12-24",
       "pub_kst": "2026-12-24 07:48"
+    },
+    {
+      "id": "us:뉴욕증시기술주강세에반등나스닥114%↑",
+      "cat": "us",
+      "cat_label": "미국·글로벌",
+      "title": "뉴욕 증시, 기술주 강세에 반등… 나스닥 1.14%↑",
+      "source": "Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd1BOUVZEN0tFek9fSi1Xb08wOGU5RHRQTGE3VFlfaEZyeTdhLThwb1pzaUhyMGNLNVZoZktxdFd4ZmdCQzhEdWw2NFh5bFg3aHV6WDVPQXdJZURvU3d5V0ZySDh2Q2otRk9TNHR4OUtxcVk0ZWJNdGlnblBLbzlzcGhULWd0M1JmUm9GRzNiLW5oQUxLSFNJQWJ2Tk5TQQ?oc=5",
+      "pub_ts": 1798065060,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 07:31"
     },
     {
       "id": "us:뉴욕증시기술주강세에반등엔비디아4%↑앤트로픽11%↑종합",
