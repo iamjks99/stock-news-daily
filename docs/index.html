@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>주요 주식 뉴스</title>
+  <style>
+    :root {
+      --ground: #F6F7F9;
+      --card: #FFFFFF;
+      --text: #111214;
+      --quiet: #6B7078;
+      --faint: #9AA0A8;
+      --key: #111214;
+      --on-key: #FFFFFF;
+      --kr: #D9383A;
+      --us: #2563EB;
+      --economy: #0D9488;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ground: #101114;
+        --card: #1B1D22;
+        --text: #F4F5F7;
+        --quiet: #B6BAC4;
+        --faint: #7E8490;
+        --key: #F4F5F7;
+        --on-key: #111214;
+        --kr: #F87171;
+        --us: #60A5FA;
+        --economy: #2DD4BF;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--ground);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Segoe UI", sans-serif;
+      font-variant-numeric: tabular-nums;
+      word-break: keep-all;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 20px 16px 40px; }
+    h1 { margin: 0; font-size: 24px; letter-spacing: -0.02em; }
+    .updated { margin-top: 4px; font-size: 13px; color: var(--quiet); margin-bottom: 14px; }
+    .search-input {
+      width: 100%; border: 0; border-radius: 12px; background: var(--card); color: var(--text);
+      font: inherit; font-size: 15px; padding: 12px 14px; margin-bottom: 12px; outline: none;
+    }
+    .search-input:focus { box-shadow: 0 0 0 2px var(--key); }
+    .chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; margin-bottom: 12px; }
+    .chip {
+      border: 0; border-radius: 999px; background: var(--card); color: var(--text);
+      font: inherit; font-size: 14px; font-weight: 500; padding: 9px 14px; white-space: nowrap;
+      cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+    }
+    .chip.active { background: var(--key); color: var(--on-key); font-weight: 600; }
+    .card { background: var(--card); border-radius: 20px; overflow: hidden; }
+    .list { display: grid; grid-template-columns: 1fr; }
+    @media (min-width: 720px) { .list { grid-template-columns: 1fr 1fr; } }
+    .row { padding: 14px 16px; text-decoration: none; color: inherit; display: block; }
+    .row:hover { opacity: 0.78; }
+    .headline { margin: 0; font-size: 15px; line-height: 1.45; font-weight: 500; }
+    .meta { margin-top: 6px; display: flex; align-items: center; flex-wrap: wrap; gap: 6px; font-size: 12px; color: var(--quiet); }
+    .dot { width: 6px; height: 6px; border-radius: 999px; display: inline-block; }
+    .dot.kr { background: var(--kr); }
+    .dot.us { background: var(--us); }
+    .dot.economy { background: var(--economy); }
+    .empty { padding: 40px 16px; text-align: center; color: var(--quiet); font-size: 14px; }
+    .footer { margin-top: 14px; text-align: center; font-size: 12px; color: var(--quiet); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>주요 주식 뉴스</h1>
+    <div class="updated" id="updated">불러오는 중...</div>
+    <input class="search-input" id="q" type="search" placeholder="종목·키워드 검색 (예: 삼성전자, 엔비디아)">
+    <div class="chips" id="chips">
+      <button class="chip active" data-cat="all">전체</button>
+      <button class="chip" data-cat="kr"><span class="dot kr"></span>국내증시</button>
+      <button class="chip" data-cat="us"><span class="dot us"></span>미국·글로벌</button>
+      <button class="chip" data-cat="economy"><span class="dot economy"></span>경제·금리</button>
+    </div>
+    <main class="card">
+      <div class="list" id="list"></div>
+      <div class="empty" id="empty" style="display:none;">표시할 뉴스가 없습니다.</div>
+    </main>
+    <div class="footer">매일 09:00 KST 자동 수집 · 180일(6개월) 이전 데이터 자동 삭제</div>
+  </div>
+  <script>
+    var articles = [], cat = "all";
+    function esc(s){return String(s||"").replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+    function render(){
+      var q = (document.getElementById("q").value || "").trim().toLowerCase();
+      var items = articles.filter(function(it){
+        if (cat !== "all" && it.cat !== cat) return false;
+        if (q && (it.title||"").toLowerCase().indexOf(q)===-1 && (it.source||"").toLowerCase().indexOf(q)===-1) return false;
+        return true;
+      }).slice(0, 120);
+      var list = document.getElementById("list"), empty = document.getElementById("empty");
+      if (!items.length){ list.innerHTML=""; empty.style.display="block"; return; }
+      empty.style.display="none";
+      list.innerHTML = items.map(function(it){
+        return '<a class="row" href="'+esc(it.link)+'" target="_blank" rel="noopener">'+
+          '<p class="headline">'+esc(it.title)+'</p>'+
+          '<div class="meta"><span class="dot '+esc(it.cat)+'"></span><span>'+esc(it.cat_label)+'</span><span>'+esc(it.source)+'</span><span>'+esc(it.pub_kst||"")+'</span></div></a>';
+      }).join("");
+    }
+    document.getElementById("chips").addEventListener("click",function(e){
+      var b = e.target.closest(".chip"); if(!b) return;
+      document.querySelectorAll(".chip").forEach(function(x){x.classList.remove("active");});
+      b.classList.add("active"); cat = b.dataset.cat; render();
+    });
+    document.getElementById("q").addEventListener("input", render);
+    fetch("./data/news.json").then(function(r){return r.json();}).then(function(d){
+      articles = d.articles || [];
+      document.getElementById("updated").textContent = (d.updated_label ? d.updated_label + " 기준" : "") + " · 총 " + (d.total || articles.length) + "건 (6개월 보관)";
+      render();
+    }).catch(function(){
+      document.getElementById("updated").textContent = "아직 수집된 데이터가 없습니다.";
+    });
+  </script>
+</body>
+</html>
