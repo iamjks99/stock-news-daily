@@ -3,7 +3,7 @@ name: Daily Stock News Collector
 on:
   schedule:
     # 매일 한국시간 09:00 (UTC 00:00) 자동 실행
-    - cron: "0 * * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
