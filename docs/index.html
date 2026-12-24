@@ -39,27 +39,52 @@
       font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Segoe UI", sans-serif;
       font-variant-numeric: tabular-nums;
       word-break: keep-all;
+      -webkit-tap-highlight-color: transparent;
     }
     .wrap { max-width: 960px; margin: 0 auto; padding: 20px 16px 40px; }
+    .head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
     h1 { margin: 0; font-size: 24px; letter-spacing: -0.02em; }
     .updated { margin-top: 4px; font-size: 13px; color: var(--quiet); margin-bottom: 14px; }
+    .admin-link {
+      flex-shrink: 0; font-size: 12px; color: var(--quiet); text-decoration: none;
+      border: 1px solid transparent; border-radius: 999px; background: var(--card);
+      padding: 7px 11px; white-space: nowrap; margin-top: 2px;
+    }
+    .admin-link:hover { color: var(--text); }
     .search-input {
       width: 100%; border: 0; border-radius: 12px; background: var(--card); color: var(--text);
       font: inherit; font-size: 15px; padding: 12px 14px; margin-bottom: 12px; outline: none;
     }
     .search-input:focus { box-shadow: 0 0 0 2px var(--key); }
-    .chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; margin-bottom: 12px; }
+    .chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; margin-bottom: 12px; scrollbar-width: none; min-width: 0; }
+    .chips::-webkit-scrollbar { display: none; }
     .chip {
       border: 0; border-radius: 999px; background: var(--card); color: var(--text);
       font: inherit; font-size: 14px; font-weight: 500; padding: 9px 14px; white-space: nowrap;
-      cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+      cursor: pointer; display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0;
+      transition: background 120ms ease-out, color 120ms ease-out, transform 120ms ease-out;
     }
+    .chip:active { transform: scale(.97); }
     .chip.active { background: var(--key); color: var(--on-key); font-weight: 600; }
     .card { background: var(--card); border-radius: 20px; overflow: hidden; }
+    .card.anim-next { animation: tab-in-right 180ms ease-out; }
+    .card.anim-prev { animation: tab-in-left 180ms ease-out; }
+    @keyframes tab-in-right {
+      from { opacity: 0; transform: translateX(18px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes tab-in-left {
+      from { opacity: 0; transform: translateX(-18px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .card.anim-next, .card.anim-prev { animation: none; }
+    }
     .list { display: grid; grid-template-columns: 1fr; }
     @media (min-width: 720px) { .list { grid-template-columns: 1fr 1fr; } }
     .row { padding: 14px 16px; text-decoration: none; color: inherit; display: block; }
     .row:hover { opacity: 0.78; }
+    .row:active { opacity: 0.6; }
     .headline { margin: 0; font-size: 15px; line-height: 1.45; font-weight: 500; }
     .meta { margin-top: 6px; display: flex; align-items: center; flex-wrap: wrap; gap: 6px; font-size: 12px; color: var(--quiet); }
     .dot { width: 6px; height: 6px; border-radius: 999px; display: inline-block; }
@@ -72,8 +97,13 @@
 </head>
 <body>
   <div class="wrap">
-    <h1>주요 주식 뉴스</h1>
-    <div class="updated" id="updated">불러오는 중...</div>
+    <div class="head">
+      <div>
+        <h1>주요 주식 뉴스</h1>
+        <div class="updated" id="updated">불러오는 중...</div>
+      </div>
+      <a class="admin-link" href="https://github.com/iamjks99/stock-news-daily/actions/workflows/collect.yml" target="_blank" rel="noopener" title="저장소 관리자만 실행할 수 있습니다">관리자 수동 수집</a>
+    </div>
     <input class="search-input" id="q" type="search" placeholder="종목·키워드 검색 (예: 삼성전자, 엔비디아)">
     <div class="chips" id="chips">
       <button class="chip active" data-cat="all">전체</button>
@@ -81,15 +111,21 @@
       <button class="chip" data-cat="us"><span class="dot us"></span>미국·글로벌</button>
       <button class="chip" data-cat="economy"><span class="dot economy"></span>경제·금리</button>
     </div>
-    <main class="card">
+    <main class="card" id="card">
       <div class="list" id="list"></div>
       <div class="empty" id="empty" style="display:none;">표시할 뉴스가 없습니다.</div>
     </main>
-    <div class="footer">매일 09:00 KST 자동 수집 · 180일(6개월) 이전 데이터 자동 삭제</div>
+    <div class="footer">매시간 자동 수집 · 5일 보관 후 자동 삭제 · 좌우로 밀어 탭 이동</div>
   </div>
   <script>
     var articles = [], cat = "all";
+    var TABS = ["all", "kr", "us", "economy"];
+    var cardEl = document.getElementById("card");
+    var chipsEl = document.getElementById("chips");
+    var animTimer = null;
+
     function esc(s){return String(s||"").replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+
     function render(){
       var q = (document.getElementById("q").value || "").trim().toLowerCase();
       var items = articles.filter(function(it){
@@ -106,15 +142,79 @@
           '<div class="meta"><span class="dot '+esc(it.cat)+'"></span><span>'+esc(it.cat_label)+'</span><span>'+esc(it.source)+'</span><span>'+esc(it.pub_kst||"")+'</span></div></a>';
       }).join("");
     }
-    document.getElementById("chips").addEventListener("click",function(e){
+
+    function setActiveChip(catName, scroll){
+      var all = chipsEl.querySelectorAll(".chip");
+      var active = null;
+      for (var i = 0; i < all.length; i++){
+        var on = all[i].dataset.cat === catName;
+        all[i].classList.toggle("active", on);
+        if (on) active = all[i];
+      }
+      if (active && scroll && active.scrollIntoView){
+        try { active.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" }); } catch(e){}
+      }
+    }
+
+    function playTabAnim(dir){
+      cardEl.classList.remove("anim-next", "anim-prev");
+      void cardEl.offsetWidth;
+      cardEl.classList.add(dir === "prev" ? "anim-prev" : "anim-next");
+      if (animTimer) clearTimeout(animTimer);
+      animTimer = setTimeout(function(){ cardEl.classList.remove("anim-next", "anim-prev"); }, 220);
+    }
+
+    function setCat(next, dir){
+      if (TABS.indexOf(next) === -1 || next === cat) return;
+      cat = next;
+      setActiveChip(next, true);
+      render();
+      playTabAnim(dir || "next");
+    }
+
+    chipsEl.addEventListener("click", function(e){
       var b = e.target.closest(".chip"); if(!b) return;
-      document.querySelectorAll(".chip").forEach(function(x){x.classList.remove("active");});
-      b.classList.add("active"); cat = b.dataset.cat; render();
+      var target = b.dataset.cat || "all";
+      var from = TABS.indexOf(cat), to = TABS.indexOf(target);
+      setCat(target, to >= from ? "next" : "prev");
     });
+
     document.getElementById("q").addEventListener("input", render);
+
+    // 좌우 스와이프로 탭 이동 (세로 스크롤과 겹치지 않게 각도·거리 제한)
+    var swipeStartX = 0, swipeStartY = 0, swipeTracking = false;
+    function swipeStart(e){
+      if (e.touches.length > 1) { swipeTracking = false; return; }
+      var t = e.target;
+      if (t && t.closest && t.closest(".chips, input, textarea, [data-no-swipe]")) { swipeTracking = false; return; }
+      var p = e.touches[0];
+      swipeStartX = p.clientX;
+      swipeStartY = p.clientY;
+      swipeTracking = true;
+    }
+    function swipeEnd(e){
+      if (!swipeTracking) return;
+      swipeTracking = false;
+      var p = e.changedTouches && e.changedTouches[0];
+      if (!p) return;
+      var dx = p.clientX - swipeStartX;
+      var dy = p.clientY - swipeStartY;
+      if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.4){
+        var idx = TABS.indexOf(cat);
+        if (idx === -1) return;
+        var nextIdx = dx < 0 ? idx + 1 : idx - 1;
+        if (nextIdx < 0 || nextIdx >= TABS.length) return;
+        setCat(TABS[nextIdx], dx < 0 ? "next" : "prev");
+      }
+    }
+    function swipeCancel(){ swipeTracking = false; }
+    cardEl.addEventListener("touchstart", swipeStart, { passive: true });
+    cardEl.addEventListener("touchend", swipeEnd, { passive: true });
+    cardEl.addEventListener("touchcancel", swipeCancel, { passive: true });
+
     fetch("./data/news.json").then(function(r){return r.json();}).then(function(d){
       articles = d.articles || [];
-      document.getElementById("updated").textContent = (d.updated_label ? d.updated_label + " 기준" : "") + " · 총 " + (d.total || articles.length) + "건 (6개월 보관)";
+      document.getElementById("updated").textContent = (d.updated_label ? d.updated_label + " 기준" : "") + " · 총 " + (d.total || articles.length) + "건 (5일 보관)";
       render();
     }).catch(function(){
       document.getElementById("updated").textContent = "아직 수집된 데이터가 없습니다.";
