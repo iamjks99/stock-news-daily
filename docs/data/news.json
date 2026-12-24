@@ -1,8 +1,8 @@
 {
-  "updated_ts": 1798089361,
-  "updated_label": "2026-12-24 14:16 KST",
+  "updated_ts": 1798089624,
+  "updated_label": "2026-12-24 14:20 KST",
   "retention_days": 5,
-  "total": 127,
+  "total": 131,
   "articles": [
     {
       "id": "economy:환율유가상승에도기업달러매도에95원내린13361원",
@@ -71,6 +71,17 @@
       "pub_kst": "2026-12-24 13:11"
     },
     {
+      "id": "us:경제읽기미중무역휴전연장뉴욕증시연말산타랠리재개",
+      "cat": "us",
+      "cat_label": "미국·글로벌",
+      "title": "[경제읽기] 미중 무역휴전 연장…뉴욕증시, 연말 산타랠리 재개",
+      "source": "연합뉴스 한민족센터",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VWnlPTkF3dnN2a3dZWEFFUUNOc3hqTDlvelhmeTAtLUtPdlN3S2o0ellCb3puU1RPSU8yMFk1NEtTLXNBMnBJQjFuWS1MZDYwR3NDUGZ1ZVA3NThoUklnZzUxdEZfWFNydWg0YlNOTzNWdGs4?oc=5",
+      "pub_ts": 1798085297,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 13:08"
+    },
+    {
       "id": "economy:한은“기준금리075%p인상시수도권집값최대113%하락”",
       "cat": "economy",
       "cat_label": "경제·금리",
@@ -124,6 +135,17 @@
       "pub_ts": 1798083139,
       "pub_date": "2026-12-24",
       "pub_kst": "2026-12-24 12:32"
+    },
+    {
+      "id": "us:앤트로픽칼매매의힘같은나스닥ETF인데01%더벌었다",
+      "cat": "us",
+      "cat_label": "미국·글로벌",
+      "title": "앤트로픽 칼매매의 힘…같은 나스닥ETF인데 0.1% 더 벌었다",
+      "source": "매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtNFhhdGN3aFFTaHU5Q1FOdDc0bDFyMXk5VW9zS05KelpqdzBCTF8zWW5Wd18xRWVaeTZvcEVkNVpsX1NQUThHQnJ6VVZBQThycWc?oc=5",
+      "pub_ts": 1798082932,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 12:28"
     },
     {
       "id": "economy:미물가상승률3년만에최고‥금리인상압박",
@@ -951,6 +973,17 @@
       "pub_kst": "2026-12-24 07:48"
     },
     {
+      "id": "us:굿모닝美증시반도체주반등에뉴욕증시상승다우5만선회복",
+      "cat": "us",
+      "cat_label": "미국·글로벌",
+      "title": "[굿모닝 美 증시] 반도체주 반등에 뉴욕증시 상승…다우 5만선 회복",
+      "source": "아시아투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45NTVEd2luN2JUbFg5S1ZVOHpsQTNuYk5uZDZIRWsyaXBuWU1wTk5nekdHSUh2SG45b2NZLVlLdzRBTmg0MW9HSFFQMlRjSjdiOGVZZlUxUmUwcmlaUTgtcGZSSXpkeF9QTThqcUV3?oc=5",
+      "pub_ts": 1798065507,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 07:38"
+    },
+    {
       "id": "us:뉴욕증시기술주강세에반등나스닥114%↑",
       "cat": "us",
       "cat_label": "미국·글로벌",
@@ -1125,6 +1158,17 @@
       "pub_ts": 1798061580,
       "pub_date": "2026-12-24",
       "pub_kst": "2026-12-24 06:33"
+    },
+    {
+      "id": "us:뉴욕증시엔비디아따라반등뜨거운물가에산타랠리불안",
+      "cat": "us",
+      "cat_label": "미국·글로벌",
+      "title": "뉴욕증시, 엔비디아 따라 반등…뜨거운 물가에 산타 랠리 '불안'",
+      "source": "뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hQ1dXTHU3WVFIdlVaZFdRck5XbnlpektxbkMyTjVaaGtvTU5iSnFPMmlyZmtubnp6YTJaQzZVMHJnQmRPdEVYQTRySlRjbEZ6eVVTX0VicWNrQXdK?oc=5",
+      "pub_ts": 1798061460,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 06:31"
     },
     {
       "id": "us:뉴욕증시기술주강세에하루만에반등‥나스닥11%↑",

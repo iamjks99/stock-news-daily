@@ -4,6 +4,7 @@ import json
 import os
 import re
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -11,6 +12,8 @@ from datetime import datetime, timedelta, timezone
 
 KST = timezone(timedelta(hours=9))
 RETENTION_DAYS = 5
+FEED_DELAY_SEC = 2.5  # 피드 간 연속 요청 간격 (구글 뉴스 RSS 429 완화)
+RETRY_DELAY_SEC = 5  # 429/5xx 응답 시 1회 재시도 전 대기
 DATA_PATH = os.path.join("data", "news.json")
 DOCS_DATA_PATH = os.path.join("docs", "data", "news.json")
 
@@ -145,6 +148,18 @@ def fetch_feed(feed):
     return items
 
 
+def fetch_feed_with_retry(feed):
+    """피드를 가져오되, HTTP 429 또는 5xx 응답이면 5초 후 한 번만 재시도한다."""
+    try:
+        return fetch_feed(feed)
+    except urllib.error.HTTPError as e:
+        if e.code != 429 and not (500 <= e.code < 600):
+            raise
+        print(f"[RETRY] {feed['label']}: HTTP {e.code} -> {RETRY_DELAY_SEC}s 후 1회 재시도")
+        time.sleep(RETRY_DELAY_SEC)
+        return fetch_feed(feed)
+
+
 def load_existing():
     if not os.path.exists(DATA_PATH):
         return []
@@ -167,16 +182,24 @@ def main():
             merged[normalize_key(it["title"])] = it
 
     new_count = 0
-    for feed in FEEDS:
+    fetched_total = 0
+    for idx, feed in enumerate(FEEDS):
+        if idx > 0:
+            time.sleep(FEED_DELAY_SEC)
         try:
-            items = fetch_feed(feed)
-            for it in items:
-                k = normalize_key(it["title"])
-                if k not in merged:
-                    merged[k] = it
-                    new_count += 1
+            items = fetch_feed_with_retry(feed)
         except Exception as e:
             print(f"[WARN] failed to fetch {feed['label']}: {e}")
+            continue
+        fetched_total += len(items)
+        added = 0
+        for it in items:
+            k = normalize_key(it["title"])
+            if k not in merged:
+                merged[k] = it
+                added += 1
+        new_count += added
+        print(f"[INFO] {feed['label']}: fetched {len(items)}, +{added} new")
 
     now_ts = int(time.time())
     cutoff_ts = now_ts - (RETENTION_DAYS * 86400)
@@ -200,11 +223,12 @@ def main():
         with open(path, "w", encoding="utf-8") as f:
             json.dump(payload, f, ensure_ascii=False, indent=2)
 
-    counts = {}
+    counts = {feed["cat"]: 0 for feed in FEEDS}
     for it in kept:
-        counts[it.get("cat", "?")] = counts.get(it.get("cat", "?"), 0) + 1
+        cat = it.get("cat", "?")
+        counts[cat] = counts.get(cat, 0) + 1
     print(
-        f"Done: +{new_count} new, -{pruned_count} pruned (>{RETENTION_DAYS}d), total={len(kept)} {counts}"
+        f"Done: +{new_count} new (fetched {fetched_total}), -{pruned_count} pruned (>{RETENTION_DAYS}d), total={len(kept)} {counts}"
     )
 
 
