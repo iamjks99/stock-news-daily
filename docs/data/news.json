@@ -1,9 +1,174 @@
 {
-  "updated_ts": 1798220549,
-  "updated_label": "2026-12-26 02:42 KST",
+  "updated_ts": 1798238991,
+  "updated_label": "2026-12-26 07:49 KST",
   "retention_days": 5,
-  "total": 272,
+  "total": 279,
   "articles": [
+    {
+      "id": "economy:연준이금리인상을멈추면어떤주식이주목받을까주末머니",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "연준이 금리인상을 멈추면…어떤 주식이 주목받을까[주末머니]",
+      "source": "아시아경제",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85ZjZ5MUtLRGQ4YmhoU3pJWVV5UkVBMW8xdWpwTjVxakNTUS1LbXFKNkNfMV9HaVRTb29TR3BYRnJqZ29kZGl5aUpPbzFJN182TDFYVm5PLUpnQnZpU1VESQ?oc=5",
+      "pub_ts": 1798238040,
+      "pub_date": "2026-12-26",
+      "pub_kst": "2026-12-26 07:34"
+    },
+    {
+      "id": "kr:코스피외국인비중8개월만에최저새해다시돌아올까",
+      "cat": "kr",
+      "cat_label": "국내증시",
+      "title": "코스피 외국인 비중 8개월만에 최저…새해 다시 돌아올까",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kcVVnR1QxQ29DZTc2OFBWRGY3b1ExR1Z3aFl6R0M3czRiUnZiUUJiVUxUNEFwbGlnam5uU3FEek1DVGdBcVQ3RE03cG1ESXl4TVhSajZvbFVPSknSAWBBVV95cUxQbGp3c0o4LUpjcW5KbVNhcmdoRjNCMW8wanRjRzdhdWd2czRGNllrQmZoNTI3a3dvUnBaN3NuWk1EYUlJSGk1djExakxBMU5XOHNoZUFWVVhDNDR0cW02QXQ?oc=5",
+      "pub_ts": 1798236303,
+      "pub_date": "2026-12-26",
+      "pub_kst": "2026-12-26 07:05"
+    },
+    {
+      "id": "kr:“산타가코스닥에찾아올까”20년중17번코스피앞섰다는데",
+      "cat": "kr",
+      "cat_label": "국내증시",
+      "title": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데",
+      "source": "매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUVjFOazd3X1NxTlNaaTZhcEhlb0tMVUtxYUtZLW41VUxrNmZiWUd0dzZ6ME5LR1RSZ21ERWZ1ZmQwTVNwQV82RTRzY2hiX3lsbnc?oc=5",
+      "pub_ts": 1798236177,
+      "pub_date": "2026-12-26",
+      "pub_kst": "2026-12-26 07:02"
+    },
+    {
+      "id": "economy:널뛰는환율에달러통장셈법분주이자받을까수수료아낄까",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "널뛰는 환율에 '달러 통장' 셈법 분주…이자 받을까, 수수료 아낄까",
+      "source": "뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WblJMcm9wdk16bVhSUEtPb2tUQ1JLeWRuZEJCTW9hNUU3MXV2Vkx6MG9fYTBCSVRHaTBudlZuUW1veG8tNnhIbERfaEE3UGZmYkV4STFoQkRQRXl0WDFWWnd3?oc=5",
+      "pub_ts": 1798236000,
+      "pub_date": "2026-12-26",
+      "pub_kst": "2026-12-26 07:00"
+    },
+    {
+      "id": "economy:캐나다기준금리275%중앙은행이밝힌12월인상이유와2027년금리변수",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "캐나다 기준금리 2.75%… 중앙은행이 밝힌 12월 인상 이유와 2027년 금리 변수",
+      "source": "뉴스N연합",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAteEY1RHM1UGlZQnV4aXZWeGJfdmRid1JFSDZvamhTd0luMEJhVTRBWU9QSy0yUUpvM0xTb1NiRThPWURrcWRZd1FB?oc=5",
+      "pub_ts": 1798235444,
+      "pub_date": "2026-12-26",
+      "pub_kst": "2026-12-26 06:50"
+    },
+    {
+      "id": "kr:2026금융결산①9000→5000천당과지옥오간롤러코스피",
+      "cat": "kr",
+      "cat_label": "국내증시",
+      "title": "[2026 금융 결산①] 9000→5000…천당과 지옥 오간 '롤러코스피'",
+      "source": "뉴시안",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02TjNhWkVGRDFGamNkb0Nkb0NDNGxxTFprNDlJeTFaWHVfMm1Gdk92eldmYUVlSjZEZnUzNDBhck5Kc2NiTGppLThoY2ZZMWpwYWFVVWtiSHpIQUtWMHlOaFlEYVEzSVpqUGtISA?oc=5",
+      "pub_ts": 1798234831,
+      "pub_date": "2026-12-26",
+      "pub_kst": "2026-12-26 06:40"
+    },
+    {
+      "id": "economy:진짜연8%맞나?예적금금리조건이곳에서한눈에",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "진짜 연 8% 맞나?…예·적금 금리조건 이곳에서 한눈에",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HdTFQZkVldGEyU1J4cFVYRGpBVlpzc1JLMlVnNEpzYVBfN3NULTd4VGhJSXBVMVl4MXlYU0xWcEp5dUdydWgtVVFPQkdjVjdXWTNZNVpVZVlHUQ?oc=5",
+      "pub_ts": 1798232403,
+      "pub_date": "2026-12-26",
+      "pub_kst": "2026-12-26 06:00"
+    },
+    {
+      "id": "kr:경제뭔데산타는코스닥시장에선물을두고갔을까요",
+      "cat": "kr",
+      "cat_label": "국내증시",
+      "title": "[경제뭔데]산타는 코스닥 시장에 선물을 두고 갔을까요",
+      "source": "경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TQlJzLS0yS1U3M3VPRUw2Vm14ZmRrS3RtZ29sSkdhVFp3RHM5dDNVbGdwY0NGeXR1Ty1tVnJRUjZsQWtRMzB3aFcybmZBNUhYSTBJa1BSNjc3UdIBX0FVX3lxTE5mLU95b2JVSHE3WVpsT1BOOW1GR3k0eXJOR0RER1NEQWdtUnNTMVVHOTk2dVB2OWtzTXVxdFFmc3J3cXZ0UE1nUmt1bUFXUkV4eUI1WG9ZUWhwZmEwanBJ?oc=5",
+      "pub_ts": 1798232400,
+      "pub_date": "2026-12-26",
+      "pub_kst": "2026-12-26 06:00"
+    },
+    {
+      "id": "kr:내년증시판바뀐다코스닥승강제도입사이드카전면손질",
+      "cat": "kr",
+      "cat_label": "국내증시",
+      "title": "내년 증시 판 바뀐다…코스닥 승강제 도입·사이드카 전면 손질",
+      "source": "조세일보",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51YmpYZmoydUdQTVdVNGtKb0dSTHpYbXJubmdSSTJTYXR2UE5adW42VEh4NFdLNzVsc21EOFZabUtycVRBRWFKbVdjSmMzVDNRYWhBamc2MXl6ckNqUmNB?oc=5",
+      "pub_ts": 1798232400,
+      "pub_date": "2026-12-26",
+      "pub_kst": "2026-12-26 06:00"
+    },
+    {
+      "id": "economy:경제포커스물가높이는반도체전세계금리변수로부상",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "[경제 포커스] 물가 높이는 반도체, 전 세계 금리 변수로 부상",
+      "source": "Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQzZEZTl4TXM0ZU0ydl8xSU1pWWMyTEdKSGwzSWxHbC00b1BreFFPdlhoUkN5N3I0bVJJblRjQkdFSmJzS2hqTnowVkZtZFBfMWtjejZrYXQyWEhENmpyOFJNcTdDaWwzdVBwR1g3aWJCODgtOWItOEVoWDk0ellQcnIwc2NWUdIBmgFBVV95cUxPNVBZZHp1dmVRVjJKMVRhUVR4N3RiMm5LTFM0cWU1VDNLVnA3UDZLbWJxanZoaVVmdWRoY19DbjE2cWMyZUpHUTVUSk9wZjl4UFlndkVGaVZ0RFc2UWhoLWdwdTZUSVh5QWdQZVFkamJBUEFSUkZWSGpGMVFkRUV0bEMyNkxZRjNvZVBwSzVwaHRNZm5HalBXZl9n?oc=5",
+      "pub_ts": 1798232400,
+      "pub_date": "2026-12-26",
+      "pub_kst": "2026-12-26 06:00"
+    },
+    {
+      "id": "economy:제2의파월되나인플레속트럼프금리인하압박마주한케빈워시",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "'제2의 파월' 되나…인플레 속 트럼프 금리인하 압박 마주한 케빈 워시",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1Nl9EWjlwVkpWSXdFenpiejdRQWZHTzhKNVFwQ3dyOER4YjhXWkpKZ0lRTHhXVFZwLThlRGNBX3BOaDBKQlZEaTNCZUdHYWZRYWhzbnB5VVh6alJCdmdGdEF6MnRmckl60gFuQVVfeXFMUHh1WGlDYlpNTXlQTXZDdlRNSnpPci15VHg2ZUF2cW1ueVNVLWtFRnNybXRKZHI1SkdmaXdvaGo4cVFpRjZXQk04d1VsbGtlc2RLNmxud1JaMlpwR1ltcnhqV0VjYS13UmJZdHE1MHc?oc=5",
+      "pub_ts": 1798232400,
+      "pub_date": "2026-12-26",
+      "pub_kst": "2026-12-26 06:00"
+    },
+    {
+      "id": "economy:세상을지배하는미국국채금리PADO",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "세상을 지배하는 미국 국채 금리 [PADO]",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzZW9JLXJkaUN4QWZ0Ti01MXFDR3BiMHVXcVpEODRmSlN6MVBOUXAtZkNQTXRKOXIyd0pQYnFvVkhpb2ZvVWlrNGJHaGtrSVNqcWV4UXdBMmhTNG9CNGJ6ZUNnX3ZXV2FB0gFuQVVfeXFMTUVkVFJOV0ZOdnh3b0k1dEpXTlUya3hBbWc5cHdPXzN5OGdpMEJSUmQ1TmYtQy1RVXB1amRkajhpVGlfTGpRVVVsdENUenN3VFBaWGhJdS1qMGpzSkh3OW12eUh2a1RWdkwwTFBIbXc?oc=5",
+      "pub_ts": 1798232400,
+      "pub_date": "2026-12-26",
+      "pub_kst": "2026-12-26 06:00"
+    },
+    {
+      "id": "economy:日도쿄근원물가31%상승18개월만에최고치추가금리인상가능성↑",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "日 도쿄 근원물가 3.1% 상승…18개월 만에 최고치·추가 금리 인상 가능성↑",
+      "source": "블루밍비트",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zV1hvZDBfNVdjbDJoejdSU3JheDVCbEtjZDRXMVBRemdFbnJnYm5LM0FFU0dtOTlialFQOUpySUhzYXBxbFl5OGhSRE5vaHNC?oc=5",
+      "pub_ts": 1798230187,
+      "pub_date": "2026-12-26",
+      "pub_kst": "2026-12-26 05:23"
+    },
+    {
+      "id": "us:SPXS&P500매매전략정리",
+      "cat": "us",
+      "cat_label": "미국·글로벌",
+      "title": "SPX(S&P500) 매매 전략 정리.",
+      "source": "네이버 프리미엄콘텐츠",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMGRZRGJvQU5xQmltdnRrXzNPWUo1aWlrWmlFTDFvWWZlbHl0QzQ2VDRjYkg4NlV1NE5LQmpRWG4wV3dSRUZVcHNGUFNneS1mYlhnZFFEWFNtc24tLTNVYWl6RUlacEwwc0RQS1dQeUEydVFMeVZmd1dpWjF3c3ZYeGh2cThqMi11TGtqbg?oc=5",
+      "pub_ts": 1798226880,
+      "pub_date": "2026-12-26",
+      "pub_kst": "2026-12-26 04:28"
+    },
+    {
+      "id": "kr:삼성SK하이닉스코스피예상순이익72%차지2027년반도체3465조원PC값15",
+      "cat": "kr",
+      "cat_label": "국내증시",
+      "title": "삼성·SK하이닉스, 코스피 예상 순이익 72% 차지…2027년 반도체 3465조 원·PC값 15.7% 상승",
+      "source": "글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdDdocmJNYV9pT2kyYmswVGtWNDZxa1JZVGlpdTZSSHM3R0dINnJMY2NfNXJyU0FBalNLMHhTTm1SaG1GNzNwaGpLNmpIek1wOUV5cjhUeG5pRHVNaVZZVWkzMkpGMlJCT0dxLWt6SmM2emt0ZXBnNldfMXphZVowTjJn?oc=5",
+      "pub_ts": 1798223100,
+      "pub_date": "2026-12-26",
+      "pub_kst": "2026-12-26 03:25"
+    },
     {
       "id": "kr:증시심층분석2026년한국증시10대뉴스와2027년의5대구조개혁과제",
       "cat": "kr",
@@ -58,6 +223,17 @@
       "pub_ts": 1798211398,
       "pub_date": "2026-12-26",
       "pub_kst": "2026-12-26 00:09"
+    },
+    {
+      "id": "us:미국주식분석마이크로소프트애저매출48%급증설비투자도500억달러육박AI버블경",
+      "cat": "us",
+      "cat_label": "미국·글로벌",
+      "title": "[미국주식 분석] 마이크로소프트 애저 매출 48% 급증, 설비투자도 500억 달러 육박… AI 버블 경계론 다시 고개",
+      "source": "CEO Economy",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1td1JONEllT1g3S0dtRk9HYTB6T2diSHNkVXN2cXkya0RzMlFZQnMtMy1vaWRFamZ1Q2ZlejByRG9oNWtmVXNuRjNTYUdPQzdIQk1ISm15ODJJYkRFM0U0dWxHX1BpUQ?oc=5",
+      "pub_ts": 1798211210,
+      "pub_date": "2026-12-26",
+      "pub_kst": "2026-12-26 00:06"
     },
     {
       "id": "kr:코스피내년전망은?국내증권사최고9000vs월가7000선",
@@ -126,17 +302,6 @@
       "pub_kst": "2026-12-25 21:26"
     },
     {
-      "id": "economy:달러-원성탄절한산한분위기속1330원후반대",
-      "cat": "economy",
-      "cat_label": "경제·금리",
-      "title": "달러-원, 성탄절 한산한 분위기 속 1,330원 후반대",
-      "source": "KB Think",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wSjJ3UkloNTJ5eFU5cW1CYjBLZUJLc08yVzhYci1yZVZkUTNaWURLQmxmVGQ1V1JIV1c1V3daVkE4V3UxWVoyWXB6MVZZbmdKVjViS1lqdWs1V0U5ZHA5UGdoSDFKbnQ1WlpiRzF4N1g5UQ?oc=5",
-      "pub_ts": 1798201579,
-      "pub_date": "2026-12-25",
-      "pub_kst": "2026-12-25 21:26"
-    },
-    {
       "id": "kr:내년코스피5000~7000선전망연초증시주요변수는",
       "cat": "kr",
       "cat_label": "국내증시",
@@ -146,6 +311,17 @@
       "pub_ts": 1798201380,
       "pub_date": "2026-12-25",
       "pub_kst": "2026-12-25 21:23"
+    },
+    {
+      "id": "us:미국주식분석나스닥3개월최고치대비-87%인데메타는이달+16%성탄휴장속AI버",
+      "cat": "us",
+      "cat_label": "미국·글로벌",
+      "title": "[미국주식 분석] 나스닥 3개월 최고치 대비 -8.7%인데 메타는 이달 +16%…성탄 휴장 속 AI버블 경계감",
+      "source": "CEO Economy",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53MlVNblA0blItaWVvVXg2ZDdlLWRZdzFyZWlSYXZIXzZrMVNIZXZmMC1PZDZSemtGT0ExVTNXb0pzc3d3bnpUT1MzbjFWR2VKblFMaHFpdDV2LWtWRVdwRFlFVDViZw?oc=5",
+      "pub_ts": 1798200321,
+      "pub_date": "2026-12-25",
+      "pub_kst": "2026-12-25 21:05"
     },
     {
       "id": "economy:달러79%뛴해에원화는78%강세반도체금리네고의힘",
@@ -247,17 +423,6 @@
       "pub_kst": "2026-12-25 17:15"
     },
     {
-      "id": "economy:똑똑한경매미국금리또올랐다다가구경매월세수익률대출이자넣고다시계산하는방법—05",
-      "cat": "economy",
-      "cat_label": "경제·금리",
-      "title": "[똑똑한경매] 미국 금리 또 올랐다, 다가구 경매 월세 수익률 대출이자 넣고 다시 계산하는 방법 — 0.5%p면 입찰가 5,000만 원 차이",
-      "source": "네이버 프리미엄콘텐츠",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRnVrN1owajBUdlRWOVNqa0lWaGNxbHhFWWljbFg2N0VLTUxtd3dmdXRXNmNiX3QyQkF3elN4OGptajVfTEdFS1NxTEVzb2ZwcUJuN2l1MTl5MTNfUHlqZFMwMjRtbkhTbEdpYmRtNnRla184N1p1Y25VT2pOaGw4Tl8xRjZ2NXRZcWoxNA?oc=5",
-      "pub_ts": 1798186307,
-      "pub_date": "2026-12-25",
-      "pub_kst": "2026-12-25 17:11"
-    },
-    {
       "id": "kr:코스닥살리기1년헛바퀴시장체질개선못해",
       "cat": "kr",
       "cat_label": "국내증시",
@@ -291,17 +456,6 @@
       "pub_kst": "2026-12-25 16:25"
     },
     {
-      "id": "economy:세상을지배하는미국국채금리",
-      "cat": "economy",
-      "cat_label": "경제·금리",
-      "title": "세상을 지배하는 미국 국채 금리",
-      "source": "https://www.pado.kr/",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuV25XREkxTko0bkR2OC10ZTZoT2pEcjZOTDZpdW9oaGxiVkp0RXEtQ2ZVUE5zTG5iTHg3Y2ZOT1c4SnF2R1VlZmp1bUNxOXJxa0NHX0Niemd3VFk?oc=5",
-      "pub_ts": 1798183410,
-      "pub_date": "2026-12-25",
-      "pub_kst": "2026-12-25 16:23"
-    },
-    {
       "id": "us:미국주식만담는건바람직하지않다전문가의중장기투자전망",
       "cat": "us",
       "cat_label": "미국·글로벌",
@@ -311,17 +465,6 @@
       "pub_ts": 1798178640,
       "pub_date": "2026-12-25",
       "pub_kst": "2026-12-25 15:04"
-    },
-    {
-      "id": "economy:달러79%뛰며4년만최대상승눈앞유로88%하락원화78%강세",
-      "cat": "economy",
-      "cat_label": "경제·금리",
-      "title": "달러 7.9% 뛰며 4년 만 최대 상승 눈앞…유로 8.8% 하락·원화 7.8% 강세",
-      "source": "전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VTTctVGpRYlctM0tIdk1ZV1hBSUEtM1ZmR202R3RYdE1DVUp0TUdWb09kYTdpcmdCSjlDdExBaDBFV1VrVXZtd1l6U1N5QQ?oc=5",
-      "pub_ts": 1798178040,
-      "pub_date": "2026-12-25",
-      "pub_kst": "2026-12-25 14:54"
     },
     {
       "id": "kr:몸값낮아진게되레약됐나코스닥새내기株일제히급등",
@@ -388,17 +531,6 @@
       "pub_ts": 1798174200,
       "pub_date": "2026-12-25",
       "pub_kst": "2026-12-25 13:50"
-    },
-    {
-      "id": "economy:도쿄환시달러-엔161엔대후반서약보합실수요개입경계",
-      "cat": "economy",
-      "cat_label": "경제·금리",
-      "title": "[도쿄환시] 달러-엔, 161엔대 후반서 약보합…실수요·개입 경계",
-      "source": "KB Think",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pLW1xMzE2T2pSaVI0SUlsLU16TDQwUjAzclM1NHNXaWpKYXBwMVRUYk9oZUotWHZ0UTNCTk5oa0M4NC1JWnh3b0RCSVB1T0dEMjB3bkxHMHJGMWtncGFUNi12WUtzVm1TbUpQcWxYM2lwZw?oc=5",
-      "pub_ts": 1798173593,
-      "pub_date": "2026-12-25",
-      "pub_kst": "2026-12-25 13:39"
     },
     {
       "id": "us:뉴욕증시산타랠리시작연말연시상승장기대감고조",
@@ -500,17 +632,6 @@
       "pub_kst": "2026-12-25 12:10"
     },
     {
-      "id": "economy:금리상승에금융권건전성부담한은저축은행증권사취약성경고",
-      "cat": "economy",
-      "cat_label": "경제·금리",
-      "title": "금리 상승에 금융권 건전성 부담…한은, 저축은행·증권사 취약성 경고",
-      "source": "더파워",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBUVEVpV0d5TUpmcHdZMDc0cTVfR2dYeXVoSUxtU2JKc1hOdGdTeG5OWmFJc1E4bnFQazJfLUhiS1EzMFBDeS1waGlqeG1JSjdURWJhcm9BOHZKeE5ZUWFzTlcxOE9ySEMtV3dDamFpTU9ZYzRBOV9mUHdRdUlJUQ?oc=5",
-      "pub_ts": 1798167600,
-      "pub_date": "2026-12-25",
-      "pub_kst": "2026-12-25 12:00"
-    },
-    {
       "id": "us:월가내년美증시전망엇갈려S&P500전망치최대29%격차",
       "cat": "us",
       "cat_label": "미국·글로벌",
@@ -599,17 +720,6 @@
       "pub_kst": "2026-12-25 11:05"
     },
     {
-      "id": "economy:플래티넘퍼스펙티브-리스금리백워데이션이말해주는실물백금시장",
-      "cat": "economy",
-      "cat_label": "경제·금리",
-      "title": "플래티넘 퍼스펙티브 - 리스 금리·백워데이션이 말해주는 실물 백금 시장",
-      "source": "네이버페이 머니스토리",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tbXVPQnlxaWV3MS1wZHBuYWZwWDhGTE5iYWdFX0xwemh1ZGd3V3M3Y3dDdmZ1NHhOSG1manFWM3I0SW1abV95SWJuenM2MEpvMzVIV0h1UEZrZw?oc=5",
-      "pub_ts": 1798163851,
-      "pub_date": "2026-12-25",
-      "pub_kst": "2026-12-25 10:57"
-    },
-    {
       "id": "us:뉴욕증시산타랠리기대에일제히상승다우086%↑",
       "cat": "us",
       "cat_label": "미국·글로벌",
@@ -619,17 +729,6 @@
       "pub_ts": 1798163477,
       "pub_date": "2026-12-25",
       "pub_kst": "2026-12-25 10:51"
-    },
-    {
-      "id": "economy:美내년1분기이후금리인하2년물국채금리1%P이상급락",
-      "cat": "economy",
-      "cat_label": "경제·금리",
-      "title": "\"美 내년 1분기 이후 금리 인하…2년물 국채 금리 1%P 이상 급락\"",
-      "source": "머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAweXBubDc1TXUyaElqQlZFMkQydnJmc0JIckRaOEdLTDNORUhJM1k4TndqVEFhMlpLLWlPMzZmNnpFeU8wNmhYVzZDT2JUVXJ5UVdHTDlCMHZvSy1jZHZpSUxuNE9ZazlY0gFuQVVfeXFMTVBUZjVXcWRWdi1ZVFZkamQzZFR6V0RpdXptQ0xYaHB6czIwZEEwMGJVQ3c2N0NXMlptWWVwNFR3WEVsNnRoV0M5b3RiY19WMFdOMUpVOGtCTUx0RGp0SkZrUnEzQkRSQU5wVklRbmc?oc=5",
-      "pub_ts": 1798163407,
-      "pub_date": "2026-12-25",
-      "pub_kst": "2026-12-25 10:50"
     },
     {
       "id": "kr:코스피9300대까지증권가전망성적표낙제",
@@ -1015,17 +1114,6 @@
       "pub_ts": 1798148715,
       "pub_date": "2026-12-25",
       "pub_kst": "2026-12-25 06:45"
-    },
-    {
-      "id": "economy:반도체호황에기업금리완충력개선순부담률하락",
-      "cat": "economy",
-      "cat_label": "경제·금리",
-      "title": "반도체 호황에 기업 금리 완충력 개선…순부담률 하락",
-      "source": "미디어펜",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lVXVhMmZsWXJiSUZMRTR1dVZPcWpWYXk0OHprUE44aUVjbU5ZbUJxUy1YTUZRaXRSZHd0LXFSbWZHWk5ZZ1BGclprci1USzBmNmRCVNIBWEFVX3lxTE9kdFFNZnZCMEpWdEMxb2p1ZC1tREhtSW5hNlY0bDctWUZmQWlhZVdWNDB6SmhBQkd6MEc1Y2E1TmZ1RWZGeGc4QnVNZk1oRjhZc0tJR2hJSVk?oc=5",
-      "pub_ts": 1798147819,
-      "pub_date": "2026-12-25",
-      "pub_kst": "2026-12-25 06:30"
     },
     {
       "id": "us:산타랠리문턱서美증시한주간반도체만뒷걸음",
@@ -1798,6 +1886,17 @@
       "pub_kst": "2026-12-24 15:50"
     },
     {
+      "id": "economy:외환원/달러환율35원내린13354원15:30기준가",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "[외환] 원/달러 환율 3.5원 내린 1,335.4원(15:30 기준가)",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00bHgtUlRVZ1AwSURTVVFzRjVkdkZ0NHdKTHh0R3lMZXRHRnNta09uQnhrUU92WXJzNEdxc1Rld1Y2aXlNeVoxNGkwQU95cmNsV2p3eEVZNXpmRGvSAWBBVV95cUxNV3JFbjVvVGl6cjU3T1M4UzhnaXBfTWJBTTMybHVHSl9FUnBFNF9BTTF0RDZObnBib21PUHhkcXoycVdNaDVIZXZUVEFBTzhBMUlUblBBVGUxbVdyZS16RjY?oc=5",
+      "pub_ts": 1798094815,
+      "pub_date": "2026-12-24",
+      "pub_kst": "2026-12-24 15:46"
+    },
+    {
       "id": "kr:코스피기관15조원매수에상승마감코스닥은하락",
       "cat": "kr",
       "cat_label": "국내증시",
@@ -2225,17 +2324,6 @@
       "pub_ts": 1798072758,
       "pub_date": "2026-12-24",
       "pub_kst": "2026-12-24 09:39"
-    },
-    {
-      "id": "economy:미물가상승률3년만에최고치‥금리인상압박",
-      "cat": "economy",
-      "cat_label": "경제·금리",
-      "title": "미 물가 상승률 3년 만에 최고치‥\"금리인상 압박\"",
-      "source": "MBC 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0dUxBcWRHQlQ0UlVtSm96WVpOU2o4bmtaeEtLZl9QSDJTUVhCWDlPMGlTN01PLUp6V211alh1LWZnZXRPVjl5eXVfUV9BM2IzWWJCdjdWNjRweGZHYkVKYlNfdThyZGtxQ1Q2MnBHSFB1bDI1U3FHdtIBeEFVX3lxTE1JYWUxamI2c2R5M3pwTml2NzI4bDY2QkNGRGZ6aGhxMVpjaUl5MnVnRng2d25uLWVjdS1oOC1scmhzX1lReGJHaFEtcWtQM3N1UVU1QXBjMEZ3SnFjaTFsQmpBMlZiOFRxVUg4V0JVLVNVZDFFNTNYLQ?oc=5",
-      "pub_ts": 1798072733,
-      "pub_date": "2026-12-24",
-      "pub_kst": "2026-12-24 09:38"
     },
     {
       "id": "kr:산타안오나코스피장초반5260선강보합권외인순매도",
@@ -2709,17 +2797,6 @@
       "pub_ts": 1798063205,
       "pub_date": "2026-12-24",
       "pub_kst": "2026-12-24 07:00"
-    },
-    {
-      "id": "economy:금리075%p오르면서울아파트값11%하락",
-      "cat": "economy",
-      "cat_label": "경제·금리",
-      "title": "\"금리 0.75%p 오르면 서울 아파트값 11% 하락\"",
-      "source": "MBC 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90S2FiZkdLMnAycXBfa01mblZ3aF9JTDJPZWFSY04zTDRTUXlUV1dxOGZfR2xuUzNqOGtVN1F2V2FwY25YMl9PeDQ2eWhQZHNvSU5YZWlsMjRFdW9LQXVIdmxTNldZMHFha2o3eGVtTHlyWVdwV24wVTAwSdIBe0FVX3lxTE5LdzYycVlDbF9ybm5DcUJaS1U2WXdST3ZiY24zTlhyLWM0Ymc0MjlVOEFLNmNzR043WVpYODk1V19hNVN6c1ZNc21ud294NVV0Zk5CZklOUm1NWDZyMGNlcF9mMm1ueGJzeTl6Y0pTcERsMGkwaTJwX1lpVQ?oc=5",
-      "pub_ts": 1798062425,
-      "pub_date": "2026-12-24",
-      "pub_kst": "2026-12-24 06:47"
     },
     {
       "id": "us:글로벌증시뉴욕증시하루만에반등’산타랠리’기대감",
