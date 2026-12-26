@@ -1,9 +1,53 @@
 {
-  "updated_ts": 1798301974,
-  "updated_label": "2026-12-27 01:19 KST",
+  "updated_ts": 1798318238,
+  "updated_label": "2026-12-27 05:50 KST",
   "retention_days": 5,
-  "total": 321,
+  "total": 325,
   "articles": [
+    {
+      "id": "us:주간월가레이더S&P5007430선회복⋯연준의사록연말랠리가른다",
+      "cat": "us",
+      "cat_label": "미국·글로벌",
+      "title": "[주간 월가 레이더] S&P500 7430선 회복⋯연준 의사록, 연말 랠리 가른다",
+      "source": "포커스온경제",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vYmtiR3hVSWU5S28wbE5tVFFyTVBzSkJNSXI2dnBOem83XzhEWFZJNHFOUzlGcl9UNDMzRnI2QzRTNHNXU1prR1JJRFpGUFVadGNzUDRZNDh0VEJWbHhZ?oc=5",
+      "pub_ts": 1798315760,
+      "pub_date": "2026-12-27",
+      "pub_kst": "2026-12-27 05:09"
+    },
+    {
+      "id": "economy:연말환율1330원대무게하이닉스외국인배당7조원변수주간외환전망",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "연말 환율 1330원대 무게…하이닉스 외국인 배당 7조원 변수[주간외환전망]",
+      "source": "이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWXdVY1hLN2RRb29zZ29OLW5uZ0JjdG1OdERyM0swRkJ2MmNqUGFGY0xnSVN6anZfN3A5eTJpZDVzWDdHNTJSQXFUOWNyLWxLTnZBc1dKTUxSVVhWSmpRNUY2RjZNSWRXbjEzSGgwZDVTeGhCeGJodmJrczdRUGNydQ?oc=5",
+      "pub_ts": 1798315203,
+      "pub_date": "2026-12-27",
+      "pub_kst": "2026-12-27 05:00"
+    },
+    {
+      "id": "economy:美기업들가격인상에거리낌없어져연준물가잡기새복병",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "美 기업들 가격 인상에 거리낌 없어져…연준 물가잡기 새 복병",
+      "source": "매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CeGJTdzUxS0RhODZ5bWI2bUwyVzQ4bUU3Qjd4SXNpU3BURnJTbTVuZ2ZRMGx5TUxWb1g0dUpnN1ZNOWRoNER2eldMOXNKcjI0WFE?oc=5",
+      "pub_ts": 1798311888,
+      "pub_date": "2026-12-27",
+      "pub_kst": "2026-12-27 04:04"
+    },
+    {
+      "id": "us:미국증시美주식25일휴장일왜?뉴욕증시재개일과다음휴장은?",
+      "cat": "us",
+      "cat_label": "미국·글로벌",
+      "title": "[미국 증시] 美 주식 25일 휴장일, 왜?…뉴욕증시 재개일과 다음 휴장은?",
+      "source": "CBC뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Wc3dlcW5oZEUwVW9HaHhKZTlpVXFLdTRFX0QzTU51ektDN25aM1pGMXN4MklFeDYycUkxN1lTLWhMVE0waEZuRF9HTXNsNG5RVU1uVUc4TmlyYUNZYUE3Rzh4czBIdUFn?oc=5",
+      "pub_ts": 1798307036,
+      "pub_date": "2026-12-27",
+      "pub_kst": "2026-12-27 02:43"
+    },
     {
       "id": "kr:외국인23조팔고기관37조샀다올해마지막3거래일코스피는",
       "cat": "kr",
@@ -55,6 +99,28 @@
       "title": "뉴욕증시 산타랠리 시동…아마존·스페이스X·비자 주목",
       "source": "더페어",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zVFFqS0RnYTRqMDZDMWk3MlVuM3BGRkxPYk50TC16cXZlNU9IR0E0Y0FEUEZXc2FUdVZlOVVDMTNLTzRUTjVwUU41Q2dhd2VyQTZfNjR5M2d2RWpoZW55YXhQUHVacUVFQWNrdTZ4amrSAXRBVV95cUxORm54dWVhQy0yWVV2ajBjREVPZHlCcGRjb3doVnRPYkVaakdsLW9BQVFaajh1QXRvX2JRUXVXWGhqQVFNdDFUMGVGOE5ILW1LSHJEU1R4Zmk4TDg5T1dJc2RYaDVKYWgyRzNTNGxtdWhkRUUwSQ?oc=5",
+      "pub_ts": 1798297200,
+      "pub_date": "2026-12-27",
+      "pub_kst": "2026-12-27 00:00"
+    },
+    {
+      "id": "kr:반도체다음은바이오?2027년증시코스닥으로주도주바뀌나",
+      "cat": "kr",
+      "cat_label": "국내증시",
+      "title": "반도체 다음은 바이오?…2027년 증시, 코스닥으로 주도주 바뀌나",
+      "source": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCY1BoNHhKTVhmYzRNcGY0QWVMM3pKekRuUjZyeGpEQkxtd3VvQ3ZWQmR4QWY2bzVmRFpCNkJrX012clF6TDA5TFJ5WmNzdzlDM01MUUVGQllrclZRWk9NS9IBeEFVX3lxTE1fYUZ5QVpVa1J3dWdDcUVCSjk1ODhDeDBxR1lZQ200RTRITG9TU1I4RlNvZWRLeC1BcHRQaW1ESWo1cHhrb0w5NXV4YU5jOW9uWWtSdm1tR2haRW1jRjZXaFhaa2NUNTlfRGtnaWVnbXNJdTZ2T2Nvdg?oc=5",
+      "pub_ts": 1798297200,
+      "pub_date": "2026-12-27",
+      "pub_kst": "2026-12-27 00:00"
+    },
+    {
+      "id": "economy:미국금리5%안팎유지전망내년봄증시반등할까",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "미국 금리 5% 안팎 유지 전망…내년 봄 증시 반등할까",
+      "source": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01c2lkT0daTzBjeVBUWXF4Tm54MnQyajh4Z25wREh3dzh4dmt2LXBpVkgyeXFYWnpycXhhaVZWZnNNd2RNSVVfVE1LNlNkcndxU0h4TVBmaWNMZnE3YTFpMtIBeEFVX3lxTFBXNi1Ta2duMEd3ZDQyYk0xNTRiRVVEMlI4SmljRnlwZnNkVWZ1VkJJYkxBMG9mTVJuamtkWjRUamtCczdoQ2pnUXdURFpPc1d4RTVIZFBLaXp2MU0xdGRLVm1mRVVKYnZ0VUExbnYweENPdEk4MUdVZA?oc=5",
       "pub_ts": 1798297200,
       "pub_date": "2026-12-27",
       "pub_kst": "2026-12-27 00:00"
@@ -555,17 +621,6 @@
       "pub_kst": "2026-12-26 09:38"
     },
     {
-      "id": "economy:내년환율1280원vs1460원국내대형은행들조차전망엇갈렸다",
-      "cat": "economy",
-      "cat_label": "경제·금리",
-      "title": "내년 환율 '1280원 vs 1460원'···국내 대형은행들 조차 전망 엇갈렸다",
-      "source": "뉴스웨이",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14ZXFub0hyOE1GQXhodDdlUVh0YWJpcUNERlV5VG1RSGJEWWJWTjlWLUdubzhMb1MyV1NhajdpVG9xR0V4RlFqVTIxNy00NFhEb1FzNnFfVERiYUFOTE1wTjM5WGl0bEVxV3c?oc=5",
-      "pub_ts": 1798244593,
-      "pub_date": "2026-12-26",
-      "pub_kst": "2026-12-26 09:23"
-    },
-    {
       "id": "kr:코스피보유비중8개월래최저“반도체이익전망안정돼야”",
       "cat": "kr",
       "cat_label": "국내증시",
@@ -665,17 +720,6 @@
       "pub_kst": "2026-12-26 09:00"
     },
     {
-      "id": "economy:다음주경제생산소비투자반등할까올해물가도공개",
-      "cat": "economy",
-      "cat_label": "경제·금리",
-      "title": "[다음주 경제] 생산·소비·투자 반등할까…올해 물가도 공개",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KZkhaWEViUXl1eTVtemNSYWNReUFqM2pmdlJjTmNEZ3VBSDgwcDJTRzJUQWFkUVpWbUNVWFdSQWY1UXNETGxKR0VNMHVWakxnMUFWX1l4NmViV1Z2d3h6cNIBYEFVX3lxTE9KZkhaWEViUXl1eTVtemNSYWNReUFqM2pmdlJjTmNEZ3VBSDgwcDJTRzJUQWFkUVpWbUNVWFdSQWY1UXNETGxKR0VNMHVWakxnMUFWX1l4NmViV1Z2d3h6cA?oc=5",
-      "pub_ts": 1798242856,
-      "pub_date": "2026-12-26",
-      "pub_kst": "2026-12-26 08:54"
-    },
-    {
       "id": "economy:12월5주글로벌증시캘린더올해마지막변수는FOMC의사록2027년금리향방에촉각",
       "cat": "economy",
       "cat_label": "경제·금리",
@@ -742,17 +786,6 @@
       "pub_kst": "2026-12-26 08:00"
     },
     {
-      "id": "economy:반도체만축배내지갑은팍팍내년금리는또오른다고?주末머니",
-      "cat": "economy",
-      "cat_label": "경제·금리",
-      "title": "반도체만 축배, 내 지갑은 팍팍…내년 금리는 또 오른다고?[주末머니]",
-      "source": "아시아경제",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mQmpuMXFpeDVsa0x2MjVjTG9FT1JDbmlhV1NYenlUbGROaERsQVcxeU45YVNuUEVaeGpSTEsyVk8zZ19xejBpMVloVDQ4YnIxLUFXajM4Q3dKTlVOdjhEdw?oc=5",
-      "pub_ts": 1798239300,
-      "pub_date": "2026-12-26",
-      "pub_kst": "2026-12-26 07:55"
-    },
-    {
       "id": "economy:금리인상에집값은내리는데전월세자영업자이자부담은커졌다",
       "cat": "economy",
       "cat_label": "경제·금리",
@@ -762,17 +795,6 @@
       "pub_ts": 1798238879,
       "pub_date": "2026-12-26",
       "pub_kst": "2026-12-26 07:47"
-    },
-    {
-      "id": "economy:여긴좋겠네강력한복귀신호연준이금리인상멈추면어떤주식이주목받을까주末머니",
-      "cat": "economy",
-      "cat_label": "경제·금리",
-      "title": "\"여긴 좋겠네, 강력한 복귀 신호\"…연준이 금리인상 멈추면 어떤 주식이 주목 받을까[주末머니]",
-      "source": "아시아경제",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85ZjZ5MUtLRGQ4YmhoU3pJWVV5UkVBMW8xdWpwTjVxakNTUS1LbXFKNkNfMV9HaVRTb29TR3BYRnJqZ29kZGl5aUpPbzFJN182TDFYVm5PLUpnQnZpU1VESQ?oc=5",
-      "pub_ts": 1798238040,
-      "pub_date": "2026-12-26",
-      "pub_kst": "2026-12-26 07:34"
     },
     {
       "id": "kr:코스피외국인비중8개월만에최저새해다시돌아올까",
@@ -808,17 +830,6 @@
       "pub_kst": "2026-12-26 06:40"
     },
     {
-      "id": "economy:경제포커스물가높이는반도체전세계금리변수로부상",
-      "cat": "economy",
-      "cat_label": "경제·금리",
-      "title": "[경제 포커스] 물가 높이는 반도체, 전 세계 금리 변수로 부상",
-      "source": "Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQzZEZTl4TXM0ZU0ydl8xSU1pWWMyTEdKSGwzSWxHbC00b1BreFFPdlhoUkN5N3I0bVJJblRjQkdFSmJzS2hqTnowVkZtZFBfMWtjejZrYXQyWEhENmpyOFJNcTdDaWwzdVBwR1g3aWJCODgtOWItOEVoWDk0ellQcnIwc2NWUdIBmgFBVV95cUxPNVBZZHp1dmVRVjJKMVRhUVR4N3RiMm5LTFM0cWU1VDNLVnA3UDZLbWJxanZoaVVmdWRoY19DbjE2cWMyZUpHUTVUSk9wZjl4UFlndkVGaVZ0RFc2UWhoLWdwdTZUSVh5QWdQZVFkamJBUEFSUkZWSGpGMVFkRUV0bEMyNkxZRjNvZVBwSzVwaHRNZm5HalBXZl9n?oc=5",
-      "pub_ts": 1798233234,
-      "pub_date": "2026-12-26",
-      "pub_kst": "2026-12-26 06:13"
-    },
-    {
       "id": "economy:진짜연8%맞나?예적금금리조건이곳에서한눈에",
       "cat": "economy",
       "cat_label": "경제·금리",
@@ -852,12 +863,12 @@
       "pub_kst": "2026-12-26 06:00"
     },
     {
-      "id": "economy:제2의파월되나인플레속트럼프금리인하압박마주한케빈워시",
+      "id": "economy:경제포커스물가높이는반도체전세계금리변수로부상",
       "cat": "economy",
       "cat_label": "경제·금리",
-      "title": "'제2의 파월' 되나…인플레 속 트럼프 금리인하 압박 마주한 케빈 워시",
-      "source": "머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1Nl9EWjlwVkpWSXdFenpiejdRQWZHTzhKNVFwQ3dyOER4YjhXWkpKZ0lRTHhXVFZwLThlRGNBX3BOaDBKQlZEaTNCZUdHYWZRYWhzbnB5VVh6alJCdmdGdEF6MnRmckl60gFuQVVfeXFMUHh1WGlDYlpNTXlQTXZDdlRNSnpPci15VHg2ZUF2cW1ueVNVLWtFRnNybXRKZHI1SkdmaXdvaGo4cVFpRjZXQk04d1VsbGtlc2RLNmxud1JaMlpwR1ltcnhqV0VjYS13UmJZdHE1MHc?oc=5",
+      "title": "[경제 포커스] 물가 높이는 반도체, 전 세계 금리 변수로 부상",
+      "source": "Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQzZEZTl4TXM0ZU0ydl8xSU1pWWMyTEdKSGwzSWxHbC00b1BreFFPdlhoUkN5N3I0bVJJblRjQkdFSmJzS2hqTnowVkZtZFBfMWtjejZrYXQyWEhENmpyOFJNcTdDaWwzdVBwR1g3aWJCODgtOWItOEVoWDk0ellQcnIwc2NWUdIBmgFBVV95cUxPNVBZZHp1dmVRVjJKMVRhUVR4N3RiMm5LTFM0cWU1VDNLVnA3UDZLbWJxanZoaVVmdWRoY19DbjE2cWMyZUpHUTVUSk9wZjl4UFlndkVGaVZ0RFc2UWhoLWdwdTZUSVh5QWdQZVFkamJBUEFSUkZWSGpGMVFkRUV0bEMyNkxZRjNvZVBwSzVwaHRNZm5HalBXZl9n?oc=5",
       "pub_ts": 1798232400,
       "pub_date": "2026-12-26",
       "pub_kst": "2026-12-26 06:00"
@@ -916,6 +927,17 @@
       "pub_ts": 1798216440,
       "pub_date": "2026-12-26",
       "pub_kst": "2026-12-26 01:34"
+    },
+    {
+      "id": "economy:칩피크설금리주가는앞당겨반영했다",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "칩피크설·금리…주가는 앞당겨 반영했다",
+      "source": "중앙일보",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RdGpsbEM2MVBYWmdHamNRanVubTl3ejhqMHM0Q2daTU50eTZXWkdqNXZDNHQzMkVYUUpCZzNoelVLVkRfS194bWduaHNzdnJ5eWtnT3JB?oc=5",
+      "pub_ts": 1798215203,
+      "pub_date": "2026-12-26",
+      "pub_kst": "2026-12-26 01:13"
     },
     {
       "id": "economy:“금리2~3회인상전망최고4%갈수도”",
@@ -1147,6 +1169,17 @@
       "pub_ts": 1798174200,
       "pub_date": "2026-12-25",
       "pub_kst": "2026-12-25 13:50"
+    },
+    {
+      "id": "us:올해S&P500자사주매입1조2000억달러역대급AI수혜주주도",
+      "cat": "us",
+      "cat_label": "미국·글로벌",
+      "title": "올해 S&P500 자사주 매입 1조2000억달러 역대급…AI 수혜주 주도",
+      "source": "www.ebn.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1INmJZRUZUZWhkVm1UVGZtajBYeE42MXhlYmJQX3lKeGJTNHc4NTZvd3hyMmpoZ1pFNHNYTGJuY1p0ZXVKRDJCajE2TTBZVlhrNUo4UkpUUmdxUllWR0JNM01RRGhNUzla?oc=5",
+      "pub_ts": 1798173786,
+      "pub_date": "2026-12-25",
+      "pub_kst": "2026-12-25 13:43"
     },
     {
       "id": "us:뉴욕증시산타랠리시작연말연시상승장기대감고조",
@@ -1479,6 +1512,28 @@
       "pub_kst": "2026-12-25 09:00"
     },
     {
+      "id": "economy:올해달러79%뛰었다4년만최대상승률눈앞",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95NWYyRmhhZXdvQXQyc3J0LV9ZTHY2X0ZwUkxvR0Nvazg4OV9FTy1DaWtjN1YtblhpY21EcTgtb2xHeFE3b1pOMGNlbENiSU10YW5fR1hvenQtYjDSAWBBVV95cUxNSDk3dWtzTm1RSXU4V19lT1lBNFdxQjN5bFlOQlBnbTNaYUxCZjhiNF81blZFaHhtQlZiTndyRFd3QkcyWjdRVUdqbHFIT09CSHNvTEIwNWZva0hBVGRlTGk?oc=5",
+      "pub_ts": 1798156782,
+      "pub_date": "2026-12-25",
+      "pub_kst": "2026-12-25 08:59"
+    },
+    {
+      "id": "us:미중무역휴전에나스닥06%상승반도체주는약세",
+      "cat": "us",
+      "cat_label": "미국·글로벌",
+      "title": "미중 무역 휴전에 나스닥 0.6% 상승… 반도체주는 약세",
+      "source": "IT조선",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TTUd1dzBpRi1URXRiU0g1THRzdF9JSXV5cTUta01UYl8ya1JaYWgxaGpsU0hQM0xfVTlhblNqZ1R4RzVFWlFCUF9nVlZub05Pbkd4YzZrbHU4amNRWm9uRTdnQm9HMUhpOGJSWU1qQXjSAXRBVV95cUxPODVhRzBYTlpjZlFpQ2ZydHZMV2NtQk14NWU2ZWRNOFFqMERETTRtcWtsS0lDRW9UZmV4ZVNfWXNmQXEzQXpjdTdERU5jR0prNFpDVXMxczhPUlRkMlBZZVdxX1Nsd2xVXzhwSDBkckVwb192TQ?oc=5",
+      "pub_ts": 1798156217,
+      "pub_date": "2026-12-25",
+      "pub_kst": "2026-12-25 08:50"
+    },
+    {
       "id": "us:올해S&P500기업자사주매입12조달러사상최대",
       "cat": "us",
       "cat_label": "미국·글로벌",
@@ -1708,17 +1763,6 @@
       "pub_ts": 1798146300,
       "pub_date": "2026-12-25",
       "pub_kst": "2026-12-25 06:05"
-    },
-    {
-      "id": "economy:올해환율과금리선방의비밀그리고내년",
-      "cat": "economy",
-      "cat_label": "경제·금리",
-      "title": "올해 환율과 금리 선방의 비밀, 그리고 내년",
-      "source": "피렌체의식탁",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53UlhNbzNZZU1fbXlZRVVCWnFadEcxSGhiMy1heHlfU0tpWl9mNW1lRzBDbHYzM2R5V0xYUGJrRjVpLWlXbzhTWFNfNVc5NkZ3ZE9VTUZQZUtWUV9FZ3hPY3Z4dFdUQ2JzNnfSAW5BVV95cUxOTGc4ZG1NSTBPYm5TTExuZ2hCZTFGcG93emlWNzgxVXB1bXhtVndLbElRV29PSDJCNU5JZnUySGdoMTlEYkM3STloY0NnM2tQd2g2MHBIODViMm9oWXoxNVFqUVNHdTI5NGlWeW5xQQ?oc=5",
-      "pub_ts": 1798145400,
-      "pub_date": "2026-12-25",
-      "pub_kst": "2026-12-25 05:50"
     },
     {
       "id": "us:산타랠리시작?뉴욕증시미중무역휴전연장에이틀째상승",
