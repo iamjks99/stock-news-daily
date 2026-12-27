@@ -1,8 +1,8 @@
 {
-  "updated_ts": 1798378322,
-  "updated_label": "2026-12-27 22:32 KST",
+  "updated_ts": 1798381795,
+  "updated_label": "2026-12-27 23:29 KST",
   "retention_days": 5,
-  "total": 398,
+  "total": 399,
   "articles": [
     {
       "id": "economy:미국10년물국채금리504%물가기대만오른걸까요?",
@@ -223,6 +223,17 @@
       "pub_ts": 1798358929,
       "pub_date": "2026-12-27",
       "pub_kst": "2026-12-27 17:08"
+    },
+    {
+      "id": "economy:금리는5%연체율은10년만에최고기업에돈풀라는주문앞에선은행",
+      "cat": "economy",
+      "cat_label": "경제·금리",
+      "title": "금리는 5%, 연체율은 10년 만에 최고…'기업에 돈 풀라'는 주문 앞에 선 은행",
+      "source": "투데이e코노믹",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFRExrYVE3Q1dYM1hHdndVY0ltTlgyQUlFdmdKeGVRT09sdkZobEZZTHdfYjd3dktBRm01VTFyaU1ubEFwbVZsQ19xMlg0clpLY055Z0F1VFJnNWR5dTUyQlM5YTY3WXc?oc=5",
+      "pub_ts": 1798358849,
+      "pub_date": "2026-12-27",
+      "pub_kst": "2026-12-27 17:07"
     },
     {
       "id": "kr:주간증시전망5200선되찾은코스피배당락美中반도체갈등변수",
@@ -718,17 +729,6 @@
       "pub_ts": 1798337421,
       "pub_date": "2026-12-27",
       "pub_kst": "2026-12-27 11:10"
-    },
-    {
-      "id": "economy:금리상승1100조자영업자빚‘눈덩이’어쩌나",
-      "cat": "economy",
-      "cat_label": "경제·금리",
-      "title": "금리상승, 1100조 자영업자 빚 ‘눈덩이’ 어쩌나",
-      "source": "스트레이트뉴스",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXYU91Rmh1bFZ0cHZVVFFxMkpBbjlGNldoZ2FacHo2ZV9tQXFJN216bVE5TUtzeHJNcDdqUlRMVlhyX2JNc3dRMnVsb1VHUExuODFFYnZjeXZRcDVvLWF3WndUd0o5emJOMUg4VGd2SFFiNVHSAXdBVV95cUxQb3A5NElBQmJMaE5VSGlOQXJKWGQtTnkyRVZEQkppdmozemQ3S2R4UFZuRC1wSWRheGpsakNObFYySVFuZkdEaFl1UGhWU1ppYmNGb29ia0huVElPcmV1TDF1WGdfWTlzSXMyQmppbHh4VU4tcWlXMA?oc=5",
-      "pub_ts": 1798336950,
-      "pub_date": "2026-12-27",
-      "pub_kst": "2026-12-27 11:02"
     },
     {
       "id": "kr:매년1월10번중7번오른코스피새해엔‘세가지변수’살펴야줍줍리포트",
@@ -1510,6 +1510,17 @@
       "pub_ts": 1798248428,
       "pub_date": "2026-12-26",
       "pub_kst": "2026-12-26 10:27"
+    },
+    {
+      "id": "us:폴스타나스닥유지위해‘1:30역주식분할’추진설1달러위기속고육책",
+      "cat": "us",
+      "cat_label": "미국·글로벌",
+      "title": "폴스타, 나스닥 유지 위해 ‘1:30 역주식분할’ 추진설…1달러 위기 속 고육책",
+      "source": "mauto.danawa.com",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdWI3R0hkRTVaTzEtbWxYZnl6Z2FTUmNrSnFZWVNFOHU0VUNnMHFEWmZtc24xRkRyQWZoV09oeUkxTXlKdFFRWUZ0OGFDOFNaMFExS0FHd2EtQ0lua1FQbUtBaUh4OHkwem1adFBwQW1EZnZIU3lUandWMVFPd1BoY053al9haDg1LWxJOG1UNEFuRzlOUVAtcFJFNHBid1B1Y19USA?oc=5",
+      "pub_ts": 1798248261,
+      "pub_date": "2026-12-26",
+      "pub_kst": "2026-12-26 10:24"
     },
     {
       "id": "kr:외국인반도체주집중매도코스피보유비중8개월만에최저",
